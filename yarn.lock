@@ -1475,17 +1475,17 @@
   dependencies:
     postcss-selector-parser "6.0.10"
 
-"@tanstack/query-core@5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.8.tgz#9d1cd62c35a9ff1f63acbc3ce5c6913ce73b5ed4"
-  integrity sha512-oApytzRNEEVTo+dA+a0vWyhFyQ5ohCo/4en6mSbm6pAdfB1jt2UAlIndfQXdaIyiup9RC8c5kd7UoRzQqQWUkQ==
+"@tanstack/query-core@5.108.11":
+  version "5.108.11"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.11.tgz#cab0d35c545ffa898a266514797224b5795c549a"
+  integrity sha512-+sNEl9tmsH9Zb2uQYH72ykLzINthofxFpaJP0F4vXpER7ok+EDXeJDq4bv50rMEpADd/RsTWuVkFecUOmnfbhQ==
 
-"@tanstack/react-query@^5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.8.tgz#f18e1b3e52869202ecee391ae81fb3ef2b3471c5"
-  integrity sha512-SR6awJE2mGumbo3n2qRa77YNYkMAczyeuDPuHPhnXGZNb5V48zEz2w2i9Lk9vXFwqNU6IAuOnkSGC8ytft5erg==
+"@tanstack/react-query@^5.108.11":
+  version "5.108.11"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.11.tgz#db3621d6a799f76ce2333f5c2a5932c39c2662fe"
+  integrity sha512-ehgquVaqgCi8s+HfFvqKx/EZkiO3+RdO969OsdRI5EyIN1jiHXRGymWcGyOapIaP+573eNsqOaNwzprciAKJNg==
   dependencies:
-    "@tanstack/query-core" "5.108.8"
+    "@tanstack/query-core" "5.108.11"
 
 "@tybys/wasm-util@^0.10.3":
   version "0.10.5"
@@ -2889,10 +2889,10 @@ html-url-attributes@^3.0.0:
   resolved "https://registry.npmjs.org/html-url-attributes/-/html-url-attributes-3.0.1.tgz"
   integrity sha512-ol6UPyBWqsrO6EJySPz2O7ZSr856WDrEzM5zMqp+FJJLGMW35cLYmmZnl0vztAZxRUoNZJFTCohfjuIJ8I4QBQ==
 
-i18next@^27.2.14:
-  version "27.2.14"
-  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.14.tgz#d61541b67dc54fbca07467d837d211e23afb9616"
-  integrity sha512-STe0SKBQ3NwnVHl3kT4sDl/EnHc2NFgmAGk7igx1kGIpFMSRaatui7PY1rf8wGd3mZBAmmyTb1rEHrU/VhkIHg==
+i18next@^27.2.17:
+  version "27.2.17"
+  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.17.tgz#30ab11c19cc73fa51ae3db540966a8cd0f5de960"
+  integrity sha512-VZAEDI25uGsPVmOAeYk8a29XSGmTrJEP83ajqUNXWO301xSAV7/tWMcobE3nkPnI74dZtyo+f7qBLxHCQJYF1w==
 
 iconv-lite@0.6:
   version "0.6.3"
@@ -3178,10 +3178,10 @@ longest-streak@^3.0.0:
   resolved "https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz"
   integrity sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==
 
-lovable-tagger@^1.3.7:
-  version "1.3.7"
-  resolved "https://registry.yarnpkg.com/lovable-tagger/-/lovable-tagger-1.3.7.tgz#985a96e1eabcf3f28af64e35cb6b2ce5f4657eb7"
-  integrity sha512-8G+SDZl87GkAiYrDXJ5pGwL3yctUBUzmSc4hGJWUoQlRkZXGtklTIPbTRRLzPh7B3qwjxbHQgGqEZpOGNjvEkA==
+lovable-tagger@^1.3.10:
+  version "1.3.10"
+  resolved "https://registry.yarnpkg.com/lovable-tagger/-/lovable-tagger-1.3.10.tgz#da979a0b542f18369cb96f4ec6a233c95da63c90"
+  integrity sha512-n9t/jxJFCwDCvOHT83h+AZTjgjUWudW4J6iMBzKdW5mJsBl0tFWuxaaEIwAyJvAmOJW5zzfhtm57o54Dk7WHHQ==
   dependencies:
     esbuild "^0.28.1"
     tailwindcss "^3.4.17"
@@ -3193,10 +3193,10 @@ lru-cache@^5.1.1:
   dependencies:
     yallist "^3.0.2"
 
-lucide-react@^1.94.0:
-  version "1.94.0"
-  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.94.0.tgz#caad09e1a1573d03412303ef6a62585cf6cf78d1"
-  integrity sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==
+lucide-react@^1.96.0:
+  version "1.96.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.96.0.tgz#8cd01588090c192d6e20dd360fd2e6c5805b16f6"
+  integrity sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw==
 
 magic-string@^1.1.0:
   version "1.4.5"
@@ -3962,15 +3962,15 @@ react-dom@^19.3.1:
   dependencies:
     scheduler "^0.28.0"
 
-react-hook-form@^7.93.0:
-  version "7.93.0"
-  resolved "https://registry.yarnpkg.com/react-hook-form/-/react-hook-form-7.93.0.tgz#2757f64b275e8cb45acdbacc307e58dc75617938"
-  integrity sha512-2SOCGeOwo6l9e9ztFj43WaqfxHYmum0hPtESqbfLxMJVdcDtHk6SU0Jp5ErBDNYilCO6hRJeMu79cqZuMQAhsA==
+react-hook-form@^7.94.0:
+  version "7.94.0"
+  resolved "https://registry.yarnpkg.com/react-hook-form/-/react-hook-form-7.94.0.tgz#359f3ab3f6b5fc63e29dddc14489b243abce8f2c"
+  integrity sha512-ebG11u+E3Lu652Gvm5aoX6UjUnbXttjXfdUWMPYnrw8qzEnYHvicgruSyX0ITOxhKABm6Mzaswbe568ZUzDvEA==
 
-react-i18next@^18.0.3:
-  version "18.0.3"
-  resolved "https://registry.npmjs.org/react-i18next/-/react-i18next-18.0.3.tgz"
-  integrity sha512-S84rtVuaKuiRtoCOspbGEaDlFjka+KvK/A5YCOr4LQ41XF3iJOrJ5rqQTD/jJHFVUf6X1i4ZMN5PGGgpz8NN6g==
+react-i18next@^18.0.5:
+  version "18.0.5"
+  resolved "https://registry.yarnpkg.com/react-i18next/-/react-i18next-18.0.5.tgz#381e95badf6841b12a57b1351661252e05a8c9f1"
+  integrity sha512-XS4NF9IjE5BbQuRrK5kmcr+p3INDvUhOJZTYnrDx6R36onK61f142x9e3b/OmnAaD8c99n61fKe7guovi8Tjmg==
   dependencies:
     html-parse-stringify "^4.0.1"
 
@@ -4196,10 +4196,10 @@ shebang-regex@^3.0.0:
   resolved "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
   integrity sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==
 
-simple-icons@^16.41.0:
-  version "16.41.0"
-  resolved "https://registry.yarnpkg.com/simple-icons/-/simple-icons-16.41.0.tgz#b6624e25e6bb862e03135492b26e251eb8828f38"
-  integrity sha512-29nOUWjDlGmcPn2IOPbYRsvDDPnQgtI3WHv2Fm/BD4eVe8rtdf+h07v4rAEco0B/jx9H3vsFjPbKZzrbzs/xbQ==
+simple-icons@^16.42.0:
+  version "16.42.0"
+  resolved "https://registry.yarnpkg.com/simple-icons/-/simple-icons-16.42.0.tgz#c7afb07b03befa169d3763bf33c706a7c4891589"
+  integrity sha512-GhPr3w9sJV0Wi8zf/AKqy3or4MD1JB5V1q3EppENndNs642JYj04eqGXTFDziFTGmcJUVNQ/ylszEjbjceFn5w==
 
 sonner@^2.0.8:
   version "2.0.8"
